@@ -43,6 +43,7 @@ h2{font-size:clamp(30px,4.4vw,50px);margin-bottom:14px}
 h3{font-size:22px;margin-bottom:10px}
 .grad{background:linear-gradient(120deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
 .w{display:inline-block;opacity:0;transform:translateY(45%);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i)*70ms)}
+.grad .w{background:linear-gradient(120deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
 @keyframes rise{to{opacity:1;transform:none}}
 .hero{padding:clamp(120px,16vw,170px) 0 70px;text-align:center}
 .lede{max-width:640px;margin:0 auto 32px;color:var(--mut);font-size:clamp(16px,2vw,19px)}
@@ -125,3 +126,8 @@ h3{font-size:22px;margin-bottom:10px}
 .mail .lk{align-self:flex-start;margin-top:18px}
 @media(max-width:900px){.about-grid{grid-template-columns:1fr}}
 @media(max-width:620px){.facts{grid-template-columns:1fr}.about-grid .card{padding:28px}}
+
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;margin-top:48px}
+.shot{margin:0}.hero>.shot{margin-top:48px}
+.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid rgba(255,255,255,.14)}
+.shot figcaption{margin-top:10px;font-size:13px;opacity:.7;text-align:center}
